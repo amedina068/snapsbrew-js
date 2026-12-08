@@ -58,10 +58,10 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/cli": "^0.18.5",
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.10",
 		"@types/node": "^22.20.7",
 		"publint": "^0.3.25",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.8",
 		"typescript": "^7.0.2",
 		"vitest": "^5.1.2"
 	}
