@@ -14,8 +14,7 @@ import type {
  * async call returns at once, and the server posts the result to `webhookUrl`.
  */
 export type SnapDelivery =
-	| { async?: false; webhookUrl?: string }
-	| { async: true; webhookUrl: string };
+	{ async?: false; webhookUrl?: string } | { async: true; webhookUrl: string };
 
 type SnapCommon = {
 	/** The overrides for the layers. */

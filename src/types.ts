@@ -63,11 +63,7 @@ export type ImageFormat = "png" | "jpeg" | "webp";
 
 /** The status of a snap or of a batch item. */
 export type SnapStatus =
-	| "pending"
-	| "processing"
-	| "completed"
-	| "failed"
-	| "canceled";
+	"pending" | "processing" | "completed" | "failed" | "canceled";
 
 /** The status of a batch. */
 export type BatchStatus = SnapStatus;
@@ -97,10 +93,7 @@ export interface Account {
 
 /** A property that a template layer accepts as an override. */
 export type LayerModification =
-	| "image_url"
-	| "text"
-	| "qr_content"
-	| "barcode_content";
+	"image_url" | "text" | "qr_content" | "barcode_content";
 
 /** One addressable layer of a template, with its current values. */
 export interface TemplateLayer {
@@ -382,12 +375,7 @@ export interface PreflightResult {
 
 /** A JSON value. The guide catalogs use it for the parts that change often. */
 export type JsonValue =
-	| string
-	| number
-	| boolean
-	| null
-	| JsonValue[]
-	| { [key: string]: JsonValue };
+	string | number | boolean | null | JsonValue[] | { [key: string]: JsonValue };
 
 /** A guide catalog. Its fields change between API versions. */
 export type GuideCatalog = { [key: string]: JsonValue };

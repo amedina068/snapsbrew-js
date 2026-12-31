@@ -6,8 +6,7 @@ import type { Batch, Snap } from "./types";
  * plain object (Node.js `IncomingHttpHeaders`, Express).
  */
 export type WebhookHeaders =
-	| Headers
-	| Readonly<Record<string, string | readonly string[] | undefined>>;
+	Headers | Readonly<Record<string, string | readonly string[] | undefined>>;
 
 /** The options of `verifyWebhook()`. */
 export interface VerifyWebhookOptions {
@@ -58,9 +57,7 @@ export interface SnapImportPayload {
  * branch.
  */
 export type WebhookPayload =
-	| SnapCompletedPayload
-	| SnapFailedPayload
-	| SnapImportPayload;
+	SnapCompletedPayload | SnapFailedPayload | SnapImportPayload;
 
 /** A webhook that passed verification. */
 export interface VerifiedWebhook {

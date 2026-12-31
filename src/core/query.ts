@@ -1,12 +1,6 @@
 /** A query value. Arrays and objects use the PHP bracket form: `variants[0][layer]=title`. */
 export type QueryValue =
-	| string
-	| number
-	| boolean
-	| null
-	| undefined
-	| readonly unknown[]
-	| object;
+	string | number | boolean | null | undefined | readonly unknown[] | object;
 
 export type QueryParams = Readonly<Record<string, QueryValue>>;
 
