@@ -14,7 +14,7 @@ Only the maintainers can read the advisory. The maintainers reply in the advisor
 
 | Version | Security fixes |
 | ------- | -------------- |
-| 0.2.x   | Yes            |
+| 0.3.x   | Yes            |
 
 ## Scope
 
