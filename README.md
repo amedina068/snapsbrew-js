@@ -8,7 +8,7 @@ The TypeScript client for a self-hosted [Snapsbrew](https://snapsbrew.com) insta
 
 One package runs on Node.js, Bun, Deno, Cloudflare Workers and other edge runtimes. The package has no runtime dependencies. It uses the global `fetch` and Web Crypto.
 
-> Status: the newest release is 0.2.0. The package is not on npm yet. Install it from GitHub.
+> Status: the newest release is 0.3.0. The package is not on npm yet. Install it from GitHub.
 
 Read the Snapsbrew SDK documentation at [snapsbrew.com/docs/sdks/overview](https://snapsbrew.com/docs/sdks/overview).
 

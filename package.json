@@ -1,6 +1,6 @@
 {
 	"name": "snapsbrew",
-	"version": "0.2.0",
+	"version": "0.3.0",
 	"description": "TypeScript client for a self-hosted Snapsbrew instance. One package for Node, Bun, Deno and Cloudflare Workers.",
 	"keywords": [
 		"snapsbrew",
